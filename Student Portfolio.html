@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+  
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #92df3b, #50a033, #16882b);
+      background-attachment: fixed;
+      background-size: cover;
+      margin: 0;
+      color: #fff;
+    }
+
+  
+    .glass-container {
+      background: rgba(255, 255, 255, 0.12);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-radius: 1rem;
+      padding: 2rem;
+      margin: 2rem auto;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+      color: #002fff;
+    }
+
+    h2 {
+      font-weight: 600;
+      color: #000000;
+      margin-bottom: 1.5rem;
+    }
+
+    .btn-primary, .btn-outline-primary {
+      border-radius: 50px;
+      padding: .6rem 1.4rem;
+    }
+
+    footer {
+      padding: 2rem 0;
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(6px);
+      color: #fff;
+    }
+
+    footer a {
+      text-decoration: none;
+      color: #e0e0e0;
+    }
+
+    footer a:hover {
+      color: #fff;
+    }
+  </style>
+</head>
+
+<body>
+ 
+  <section id="contact" class="container">
+    <div class="glass-container">
+      <div class="row g-4 align-items-start">
+        <div class="col-lg-5">
+          <h2>Contact</h2>
+          <p class="text-muted">Want to get in touch? Send a message or email me directly.</p>
+          <ul class="list-unstyled">
+            <li class="mb-2"><i class="bi bi-envelope-fill text-primary me-2"></i><strong>Email:</strong> 
+              <a href="mailto:guevarrakeith7@gmail.com">guevarrakeith7@gmail.com</a></li>
+            <li class="mb-2"><i class="bi bi-github text-dark me-2"></i><strong>GitHub:</strong> 
+              <a href="https://github.com/Keith0214" target="_blank">github.com/Keith0214</a></li>
+            <li><i class="bi bi-linkedin text-primary me-2"></i><strong>LinkedIn:</strong> 
+              <a href="https://www.linkedin.com/in/keith-lawrenz-guevarra-9b1406332" target="_blank">linkedin.com/in/keith-lawrenz-guevarra</a></li>
+          </ul>
+          <div class="mt-4">
+            <a href="mailto:guevarrakeith7@gmail.com" class="btn btn-outline-primary"><i class="bi bi-envelope"></i> Email Me</a>
+          </div>
+        </div>
+
+        <div class="col-lg-7">
+          <div class="glass-container">
+            <h5 class="mb-3">Send me a message</h5>
+            <form>
+              <div class="mb-3">
+                <label class="form-label">Name</label>
+                <input type="text" class="form-control" placeholder="Your name">
+              </div>
+              <div class="mb-3">
+                <label class="form-label">Email</label>
+                <input type="email" class="form-control" placeholder="you@example.com">
+              </div>
+              <div class="mb-3">
+                <label class="form-label">Message</label>
+                <textarea class="form-control" rows="4" placeholder="Hi! I'd like to talk about..."></textarea>
+              </div>
+              <button type="button" class="btn btn-primary"><i class="bi bi-send"></i> Send Message</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+      <div class="small">© <span id="year"></span> Keith Lawrenz Guevarra — Student Portfolio</div>
+      <div class="mt-3 mt-md-0">
+        <a href="#about" class="me-3 small">About</a>
+        <a href="#projects" class="small">Projects</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
